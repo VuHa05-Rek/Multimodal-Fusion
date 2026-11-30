@@ -1,0 +1,47 @@
+# Big Data & Lakehouse ETL
+
+pyspark>=3.5.0
+
+delta-spark>=3.1.0
+
+pyarrow>=14.0.0
+
+
+
+# Deep Learning & Pre-trained Models (ResNet-50, DistilBERT)
+
+torch>=2.1.0
+
+torchvision>=0.16.0
+
+transformers>=4.36.0
+
+Pillow>=10.0.0
+
+
+
+# Data Processing & Machine Learning
+
+numpy>=1.24.0
+
+pandas>=2.0.0
+
+scikit-learn>=1.3.0
+
+
+
+# Visualization & Evaluation
+
+matplotlib>=3.7.0
+
+seaborn>=0.13.0
+
+tqdm>=4.66.0
+
+
+
+# Demo App (Gradio / Streamlit)
+
+gradio>=4.0.0
+
+streamlit>=1.30.0
