@@ -19,7 +19,7 @@ Dự án này xây dựng một hệ thống hoàn chỉnh kết hợp **Kỹ th
 | STT | Họ và tên | MSSV | Vai trò chính |
 | :---: | :--- | :---: | :--- |
 | 1 | **Nguyễn Vũ Hà** | 23705991 | Quản lý dự án (PM), Data Engineering (PySpark/Delta Lake), Evaluation, Ablation Study & Báo cáo |
-| 2 | **Nguyễn Huỳnh Nhật Tân** | *(Điền MSSV)* | Deep Learning (PyTorch), Trích xuất đặc trưng, Huấn luyện & Tinh chỉnh Fusion, Demo & Slide |
+| 2 | **Nguyễn Huỳnh Nhật Tân** | 23650801 | Deep Learning (PyTorch), Trích xuất đặc trưng, Huấn luyện & Tinh chỉnh Fusion, Demo & Slide |
 
 ## 3. Kết quả thực nghiệm (Tập Test độc lập — 6.598 mẫu)
 
